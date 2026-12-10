@@ -51,20 +51,20 @@
           </p>
           <div class="flex items-center">
             <!-- Youtube -->
-            <SyntSocial
+            <!-- <SyntSocial
               href="https://www.youtube.com/channel/UCEPqVya-468XC9togrNwsFA"
               class="hover:bg-red-500 hover:border-red-500"
             >
               <IconYoutube />
-            </SyntSocial>
+            </SyntSocial> -->
 
             <!-- Instagram -->
-            <SyntSocial
-              href="https://www.instagram.com/fajarspasinugroho"
+            <!-- <SyntSocial
+              href="https://www.instagram.com/fa"
               class="hover:bg-pink-400 hover:border-pink-400"
             >
               <IconInstagram />
-            </SyntSocial>
+            </SyntSocial> -->
 
             <!-- Twitter -->
             <!-- <SyntSocial
@@ -75,12 +75,12 @@
             </SyntSocial> -->
 
             <!-- Tiktok -->
-            <SyntSocial
+            <!-- <SyntSocial
               href="https://www.tiktok.com/@kobojang"
               class="hover:bg-slate-900 hover:border-slate-900 dark:hover:border-white"
             >
               <IconTiktok />
-            </SyntSocial>
+            </SyntSocial> -->
 
             <!-- LinkedIn -->
             <SyntSocial
