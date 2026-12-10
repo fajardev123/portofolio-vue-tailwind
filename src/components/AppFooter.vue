@@ -123,12 +123,12 @@
           </SyntSocial>
 
           <!-- GitLab -->
-          <SyntSocial
+          <!-- <SyntSocial
             href="https://gitlab.com/fajardev48"
             class="hover:bg-orange-500 hover:border-orange-500"
           >
             <IconGitlab />
-          </SyntSocial>
+          </SyntSocial> -->
         </div>
         <p class="font-medium text-xs text-slate-500 text-center">
           Dibuat dengan ♥️ oleh
