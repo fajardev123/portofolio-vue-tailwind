@@ -4,6 +4,7 @@ export { default as IconInstagram } from "./IconInstagram.vue";
 export { default as IconTwitter } from "./IconTwitter.vue";
 export { default as IconTiktok } from "./IconTiktok.vue";
 export { default as IconLinkinid } from "./IconLinkinid.vue";
+export { default as IconGithub } from "./IconGithub.vue";
 export { default as IconGitlab } from "./IconGitlab.vue";
 export { default as IconNeutron } from "./IconNeutron.vue";
 export { default as IconVortex } from "./IconVortex.vue";

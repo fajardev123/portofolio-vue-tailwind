@@ -89,6 +89,22 @@
             >
               <IconLinkinid />
             </SyntSocial>
+
+            <!-- GitHub -->
+            <SyntSocial
+              href="https://github.com/fajardev123"
+              class="hover:bg-slate-900 hover:border-slate-900 dark:hover:bg-white dark:hover:border-white dark:hover:text-dark"
+            >
+              <IconGithub />
+            </SyntSocial>
+
+            <!-- GitLab -->
+            <SyntSocial
+              href="https://gitlab.com/fajardev48"
+              class="hover:bg-orange-500 hover:border-orange-500"
+            >
+              <IconGitlab />
+            </SyntSocial>
           </div>
         </div>
       </div>
@@ -102,6 +118,8 @@ import {
   IconTwitter,
   IconTiktok,
   IconLinkinid,
+  IconGithub,
+  IconGitlab,
 } from "./styles";
 import { SyntSocial } from "./interfaces";
 </script>

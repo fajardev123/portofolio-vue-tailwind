@@ -75,20 +75,20 @@
       <div class="w-full pt-10 border-t border-slate-700">
         <div class="flex items-center justify-center mb-5">
           <!-- Youtube -->
-          <SyntSocial
+          <!-- <SyntSocial
             href="https://www.youtube.com/channel/UCEPqVya-468XC9togrNwsFA"
             class="hover:bg-red-500 hover:border-red-500"
           >
             <IconYoutube />
-          </SyntSocial>
+          </SyntSocial> -->
 
           <!-- Instagram -->
-          <SyntSocial
+          <!-- <SyntSocial
             href="https://www.instagram.com/fajarspasinugroho"
             class="hover:bg-fuchsia-600 hover:border-fuchsia-600"
           >
             <IconInstagram />
-          </SyntSocial>
+          </SyntSocial> -->
 
           <!-- Twitter -->
           <!-- <SyntSocial
@@ -99,12 +99,12 @@
             </SyntSocial> -->
 
           <!-- Tiktok -->
-          <SyntSocial
+          <!-- <SyntSocial
             href="https://www.tiktok.com/@kobojang"
             class="hover:bg-slate-900 hover:border-slate-900"
           >
             <IconTiktok />
-          </SyntSocial>
+          </SyntSocial> -->
 
           <!-- LinkedIn -->
           <SyntSocial
@@ -112,6 +112,22 @@
             class="hover:bg-blue-500 hover:border-blue-500"
           >
             <IconLinkinid />
+          </SyntSocial>
+
+          <!-- GitHub -->
+          <SyntSocial
+            href="https://github.com/fajardev123"
+            class="hover:bg-slate-900 hover:border-slate-900 dark:hover:bg-white dark:hover:border-white dark:hover:text-dark"
+          >
+            <IconGithub />
+          </SyntSocial>
+
+          <!-- GitLab -->
+          <SyntSocial
+            href="https://gitlab.com/fajardev48"
+            class="hover:bg-orange-500 hover:border-orange-500"
+          >
+            <IconGitlab />
           </SyntSocial>
         </div>
         <p class="font-medium text-xs text-slate-500 text-center">
@@ -144,6 +160,8 @@ import {
   IconTwitter,
   IconTiktok,
   IconLinkinid,
+  IconGithub,
+  IconGitlab,
 } from "./styles";
 import { SyntSocial } from "./interfaces";
 </script>
