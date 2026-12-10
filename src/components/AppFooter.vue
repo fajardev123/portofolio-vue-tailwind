@@ -5,7 +5,7 @@
         <div class="w-full px-4 mb-12 text-slate-300 font-medium md:w-1/3">
           <h2 class="font-bold text-4xl text-white mb-5">Synt</h2>
           <h3 class="font-bold text-2xl mb-2">Hubungi Saya</h3>
-          <p>pro.fajarnugroho@gmail.com</p>
+          <p>fajardev48@gmail.com</p>
           <p>Jalan Godean Km.7</p>
           <p>D.I.Yogyakarta</p>
         </div>

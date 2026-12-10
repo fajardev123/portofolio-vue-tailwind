@@ -26,7 +26,7 @@
           </p>
 
           <a
-            href="mailto:pro.fajarnugroho@gmail.com"
+            href="mailto:fajardev48@gmail.com"
             target="_blank"
             class="px-8 py-3 text-base font-semibold text-white transition-all duration-300 ease-in-out rounded-full bg-primary hover:shadow-lg hover:opacity-90"
             >Hubungi Saya</a
